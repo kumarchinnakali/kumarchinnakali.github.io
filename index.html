@@ -157,7 +157,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   <div class="wrap">
     <div>
       <h1 id="hi">Welcome.<br>Thank you for your precious time.</h1>
-      <p class="lede"><span>I help banks and insurers build data and AI that is responsible, accountable and genuinely trusted.</span><span>My promise: your minute is valued twice, yours plus mine, a positive-sum exchange. Take what helps.</span></p>
+      <p class="lede"><span>I help banks and insurers build data and AI that is responsible, accountable and genuinely trusted.</span><span>My promise: your minute counts twice, yours plus mine. Take what helps.</span></p>
       <ul class="roles"><li>Human Agent</li></ul>
     </div>
     
@@ -167,7 +167,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 <section id="failures" class="band" aria-labelledby="fail-h">
   <div class="wrap">
     <h2 id="fail-h">Failures</h2>
-    <p class="soft">What didn't work, and what it taught me. These are the stories I learn the most from.</p>
+    <p class="soft">What didn't work, and what it taught me.</p>
     <div class="notes" id="fails"></div>
     
   </div>
@@ -176,7 +176,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 <section id="books" class="band" aria-labelledby="books-h">
   <div class="wrap">
     <h2 id="books-h">Books</h2>
-    <p class="soft">Each book starts as a conversation I couldn't stop thinking about.</p>
+    <p class="soft">Big ideas, made simple.</p>
     <div class="books" id="booklist"></div>
     
   </div>
@@ -185,7 +185,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 <section id="conferences" class="band" aria-labelledby="conf-h">
   <div class="wrap">
     <h2 id="conf-h">Conferences</h2>
-    <p class="soft">The talk is the start. The conversation after is the best part.</p>
+    <p class="soft">The talk starts the conversation.</p>
     <ul class="list" id="talks"></ul>
     
   </div>
@@ -196,10 +196,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
     <h2 id="teach-h">Teaching</h2>
     <div class="two">
       <div>
-        <p class="big">Guidance for Claude certifications and Google Cloud agentic architecture.</p>
-        <p class="soft">I hold the Claude certifications below and Google Cloud's Professional Agentic Architect. I've walked that path, so I can walk it with you. Your journey will be your own. Together, we get you there.</p>
+        <p class="big">Guidance for Claude and Google Cloud agentic certifications.</p>
+        <p class="soft">I've walked this path, and I'll walk it with you. Your journey stays your own.</p>
         <p><a class="btn" href="mailto:kumar.chinnakali@gmail.com?subject=One-to-one%20certification%20guidance">Book a session</a></p>
-        <p class="read">One-to-one and premium, at a time that suits you.</p>
+        <p class="read">One-to-one, premium, on your schedule.</p>
       </div>
       <ul class="certs" id="certs"></ul>
     </div>
@@ -209,7 +209,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 <section id="insights" class="band grey" aria-labelledby="ins-h">
   <div class="wrap">
     <h2 id="ins-h">Insights Nexus</h2>
-    <p class="soft">Where ideas meet. One question per tile, answered in a short PDF.</p>
+    <p class="soft">One question. One short PDF.</p>
     <div class="notes" id="notes"></div>
     
   </div>
@@ -218,9 +218,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 <section id="journey" class="band" aria-labelledby="j-h">
   <div class="wrap">
     <h2 id="j-h">Journey</h2>
-    <p class="soft">Founder, architect, author. One open project a year. Music is next.</p>
+    <p class="soft">Founder. Architect. Author. One open project a year.</p>
     <ol class="years" id="years"></ol>
-    <p id="project-2027" class="read" style="margin-top:24px">Project 2027 will be shared here first. Details soon.</p>
+    <p id="project-2027" class="read" style="margin-top:24px">Project 2027 starts here. Soon.</p>
     
   </div>
 </section>
@@ -229,7 +229,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   <div class="wrap two">
     <div>
       <h2 id="c-h">Say hello</h2>
-      <p class="soft">For a talk, a class or a story to share. I read every message.</p>
+      <p class="soft">A talk, a class or a story. I read every message.</p>
       <a class="mail" href="mailto:kumar.chinnakali@gmail.com">kumar.chinnakali@gmail.com</a>
     </div>
     <div>
@@ -247,18 +247,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 {
   const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const books = [
-    ['The Little Book of AI Clarity','108 simple sketches to understand agents, multi-agents and the future of intelligence. With Ajay Sharma and Anuja Kumar.','2026','https://www.amazon.ca/dp/B0HG813MNC']
+    ['The Little Book of AI Clarity','108 simple sketches on agents, multi-agents and the future of intelligence. With Ajay Sharma and Anuja Kumar.','2026','https://www.amazon.ca/dp/B0HG813MNC']
   ];
   document.getElementById('booklist').innerHTML = books.map(([t,d,y,u]) =>
     `<div class="book"><a class="cover" href="${u}" rel="noopener" aria-label="${esc(t)} cover"><small>The Little Book of</small><b>AI</b><b>Clarity.</b><em>108 simple sketches</em><i>Sharma · Chinnakali · Kumar</i></a><div><h3>${esc(t)}</h3><p>${esc(d)}</p><a class="read" href="${u}" rel="noopener">${esc(y)} · Get the book</a></div></div>`).join('');
   const talks = [
     ['MCP Dev Summit Toronto 2026','Speaker, The Linux Foundation','https://www.credly.com/badges/e4d6f9b6-b492-4684-b8c7-aa108ebf0373'],
     ['Wits Global Fintech Conference','South Africa','https://www.wits.ac.za/sef/fintech-hub/'],
-    ['Azure for Everyone','Cloud concepts for community members, Azure users or not','https://sessionize.com/kumarchinnakali']
+    ['Azure for Everyone','Cloud basics for everyone','https://sessionize.com/kumarchinnakali']
   ];
   document.getElementById('talks').innerHTML = talks.map(([t,c,u]) => `<li><b>${esc(t)}</b><span>${esc(c)}</span><a class="read" href="${u}" rel="noopener">Details</a></li>`).join('');
   const fails = [
-    ['Happiest Neurons','I co-founded it, and it failed. We lost focus and didn’t prioritise well.','Choose fewer things, and finish them. I also left with great friends.']
+    ['Happiest Neurons','I co-founded it. It failed: we lost focus.','Do fewer things, and finish them. I kept great friends.']
   ];
   document.getElementById('fails').innerHTML = fails.map(([t,w,l]) => `<article><h3>${esc(t)}</h3><p>${esc(w)}</p><p><b>Lesson:</b> ${esc(l)}</p></article>`).join('');
   const years = [
@@ -266,7 +266,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
     ['done','Capgemini','Financial Services Insights & Data',''],
     ['done','Project 2025','The Human-in-Progress Letter','projects/project-2025-human-in-progress-letter.pdf'],
     ['now','Project 2026','Shared on LinkedIn',''],
-    ['','Project 2027','Lives here, on this site','#project-2027']
+    ['','Project 2027','Here, on this site','#project-2027']
   ];
   document.getElementById('years').innerHTML = years.map(([c,t,d,u]) => `<li class="${c}"><i></i><b>${u?`<a href="${u}">${esc(t)}</a>`:esc(t)}</b><span>${esc(d)}</span></li>`).join('');
   const notes = [
