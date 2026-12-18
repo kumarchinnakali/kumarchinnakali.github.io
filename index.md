@@ -1,0 +1,35 @@
+# Kumar Chinnakali
+
+Welcome. Thank you for your precious time. I'm Kumar. Helping banks and insurers build data and artificial intelligence that is responsible, accountable, and genuinely trusted. Leading Claude Atelier Community. Fintech Open Source Foundation Ambassador. Speaker & Author. Each section is short. Take what helps.
+
+## Failures
+
+- **Happiest Neurons:** I co-founded it, and it failed. We lost focus and didn't prioritise well. Lesson: choose fewer things, and finish them. I also left with great friends.
+
+## Books
+
+- [The Little Book of AI Clarity](https://www.amazon.ca/dp/B0HG813MNC) (2026): 108 simple sketches to understand agents, multi-agents and the future of intelligence. With Ajay Sharma and Anuja Kumar.
+
+## Conferences
+
+- MCP Dev Summit Toronto 2026, speaker ([badge](https://www.credly.com/badges/e4d6f9b6-b492-4684-b8c7-aa108ebf0373))
+- Wits Global Fintech Conference, South Africa
+- Azure for Everyone. [Speaker profile](https://sessionize.com/kumarchinnakali)
+
+## Teaching
+
+One-to-one, premium guidance for Claude certifications (Kumar holds Claude Certified Architect – Professional and Foundations, Developer – Foundations, Associate – Foundations) and Google Cloud Professional Agentic Architect. Contact: kumarchinnakali@gmail.com
+
+## Insights Nexus
+
+One question per tile, answered in a short PDF.
+
+- [257. Open-weight or frontier: which model should run your workload?](https://www.kumarchinnakali.com/insights/257-open-weight-or-frontier.pdf)
+
+## Journey
+
+One open project a year, shared on LinkedIn: Project 2025, Project 2026, and onward. Music albums are next.
+
+## Contact
+
+Email: kumarchinnakali@gmail.com

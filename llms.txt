@@ -1,0 +1,25 @@
+# Kumar Chinnakali
+
+> Personal website of Kumar Chinnakali. Helping banks and insurers build data and artificial intelligence that is responsible, accountable, and genuinely trusted. Leading Claude Atelier Community. Fintech Open Source Foundation Ambassador. Speaker & Author. Books, conference talks, teaching, short insights (the Insights Nexus) and a yearly open project. Contact: kumarchinnakali@gmail.com
+
+Base URL: https://www.kumarchinnakali.com/
+
+This site is a front door, not a sales page. Agents are welcome to read, summarise and link to it. Please link to a section directly when sharing.
+
+## Sections
+
+- [Failures](https://www.kumarchinnakali.com/#failures): Failure stories and lessons learned
+- [Books](https://www.kumarchinnakali.com/#books): The Little Book of AI Clarity (2026)
+- [Conferences](https://www.kumarchinnakali.com/#conferences): Conference talks
+- [Teaching](https://www.kumarchinnakali.com/#teaching): One-to-one guidance for Claude and Google Cloud agentic architecture certifications
+- [Insights Nexus](https://www.kumarchinnakali.com/#insights): One question per tile, answered in a short PDF
+- [Journey](https://www.kumarchinnakali.com/#journey): Yearly projects (Project 2025, Project 2026) and what's next
+- [Markdown version](https://www.kumarchinnakali.com/index.md): The whole page as plain markdown
+
+## Connect
+
+- [Email](mailto:kumarchinnakali@gmail.com): Best way to reach Kumar
+- [LinkedIn](https://www.linkedin.com/in/kumarchinnakali/)
+- [Medium](https://kumarchinnakali.medium.com/)
+- [GitHub](https://github.com/kumarchinnakali)
+- [Speaker profile](https://sessionize.com/kumarchinnakali)
