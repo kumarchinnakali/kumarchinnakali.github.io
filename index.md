@@ -1,6 +1,6 @@
 # Kumar Chinnakali
 
-Welcome. Thank you for your precious time. I'm Kumar. Helping banks and insurers build data and artificial intelligence that is responsible, accountable, and genuinely trusted. Leading Claude Atelier Community. Fintech Open Source Foundation Ambassador. Speaker & Author. Each section is short. Take what helps.
+Welcome. Thank you for your precious time. Kumar Chinnakali Helping banks and insurers build data and artificial intelligence that is responsible, accountable, and genuinely trusted. Leading Claude Atelier Community. Fintech Open Source Foundation Ambassador. Speaker & Author. Each section is short. Take what helps.
 
 ## Failures
 
