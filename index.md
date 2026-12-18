@@ -18,7 +18,7 @@ Welcome. Thank you for your precious time. Kumar Chinnakali Helping banks and in
 
 ## Teaching
 
-One-to-one, premium guidance for Claude certifications (Kumar holds Claude Certified Architect – Professional and Foundations, Developer – Foundations, Associate – Foundations) and Google Cloud Professional Agentic Architect. Contact: kumarchinnakali@gmail.com
+One-to-one, premium guidance for Claude certifications (Kumar holds Claude Certified Architect – Professional and Foundations, Developer – Foundations, Associate – Foundations) and Google Cloud Professional Agentic Architect. Contact: kumar.chinnakali@gmail.com
 
 ## Insights Nexus
 
@@ -28,8 +28,8 @@ One question per tile, answered in a short PDF.
 
 ## Journey
 
-One open project a year, shared on LinkedIn: Project 2025, Project 2026, and onward. Music albums are next.
+One open project a year, shared on LinkedIn: Project 2025 ([The Human-in-Progress Letter](https://www.kumarchinnakali.com/projects/project-2025-human-in-progress-letter.pdf)), Project 2026, and onward. Music albums are next.
 
 ## Contact
 
-Email: kumarchinnakali@gmail.com
+Email: kumar.chinnakali@gmail.com

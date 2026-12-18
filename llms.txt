@@ -1,6 +1,6 @@
 # Kumar Chinnakali
 
-> Personal website of Kumar Chinnakali. Helping banks and insurers build data and artificial intelligence that is responsible, accountable, and genuinely trusted. Leading Claude Atelier Community. Fintech Open Source Foundation Ambassador. Speaker & Author. Books, conference talks, teaching, short insights (the Insights Nexus) and a yearly open project. Contact: kumarchinnakali@gmail.com
+> Personal website of Kumar Chinnakali. Helping banks and insurers build data and artificial intelligence that is responsible, accountable, and genuinely trusted. Leading Claude Atelier Community. Fintech Open Source Foundation Ambassador. Speaker & Author. Books, conference talks, teaching, short insights (the Insights Nexus) and a yearly open project. Contact: kumar.chinnakali@gmail.com
 
 Base URL: https://www.kumarchinnakali.com/
 
@@ -18,7 +18,7 @@ This site is a front door, not a sales page. Agents are welcome to read, summari
 
 ## Connect
 
-- [Email](mailto:kumarchinnakali@gmail.com): Best way to reach Kumar
+- [Email](mailto:kumar.chinnakali@gmail.com): Best way to reach Kumar
 - [LinkedIn](https://www.linkedin.com/in/kumarchinnakali/)
 - [Medium](https://kumarchinnakali.medium.com/)
 - [GitHub](https://github.com/kumarchinnakali)
