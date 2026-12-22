@@ -16,6 +16,12 @@ This site is a front door, not a sales page. Agents are welcome to read, summari
 - [Journey](https://www.kumarchinnakali.com/#journey): Yearly projects (Project 2025, Project 2026) and what's next
 - [Markdown version](https://www.kumarchinnakali.com/index.md): The whole page as plain markdown
 
+## Communities
+
+- FINOS Ambassador (Fintech Open Source Foundation)
+- Chief Architect Network, member
+- Claude Atelier Community, lead
+
 ## Connect
 
 - [Email](mailto:kumar.chinnakali@gmail.com): Best way to reach Kumar

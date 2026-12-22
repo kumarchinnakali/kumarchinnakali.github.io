@@ -24,6 +24,7 @@ One-to-one, premium guidance for Claude certifications (Kumar holds Claude Certi
 
 One question per tile, answered in a short PDF.
 
+- [258. Is the coding interview dead?](https://www.kumarchinnakali.com/insights/258-is-the-coding-interview-dead.pdf)
 - [257. Open-weight or frontier: which model should run your workload?](https://www.kumarchinnakali.com/insights/257-open-weight-or-frontier.pdf)
 
 ## Journey

@@ -32,7 +32,7 @@
     "memberOf": [{"@type": "Organization", "name": "Fintech Open Source Foundation (FINOS)", "description": "Ambassador"}, {"@type": "Organization", "name": "Claude Atelier Community", "description": "Leader"}],
     "hasOccupation": {"@type": "Occupation", "name": "Author, speaker and teacher"},
     "alternateName": "குமார் சின்னகாளி",
-    "knowsAbout": ["Responsible AI", "Model Context Protocol", "Agentic AI", "Data and AI governance", "Banking", "Insurance", "Open source in financial services", "Teaching", "Storytelling"],
+    "knowsAbout": ["Platform engineering", "Responsible AI", "Model Context Protocol", "Agentic AI", "Data and AI governance", "Banking", "Insurance", "Open source in financial services", "Teaching", "Storytelling"],
     "sameAs": ["https://www.linkedin.com/in/kumarchinnakali/", "https://x.com/kumarchinnakali", "https://www.instagram.com/kumarchinnakali/", "https://www.facebook.com/kumarchinnakali", "https://kumarchinnakali.medium.com/", "https://github.com/kumarchinnakali", "https://sessionize.com/kumarchinnakali"]
   }
 }
@@ -64,9 +64,9 @@ nav .mark{height:40px;width:auto;display:block}
 nav .right{margin-left:auto;display:flex;align-items:center;gap:20px;min-width:0}
 nav .links{display:flex;gap:0 18px;overflow-x:auto;scrollbar-width:none;min-width:0}
 nav .links a{flex:none}
-@media(max-width:900px){nav .mark{height:32px}nav .links{font-size:14px}}
+@media(max-width:900px){nav .mark{height:30px}nav .links{font-size:14px;gap:0 12px}nav .right{gap:12px}}
 nav .wrap>a,.tam{flex:none}nav .wrap>a{margin-left:-4px}.tam{margin-right:-4px}
-@media(max-width:640px){nav .wrap{flex-wrap:wrap;gap:4px 12px}nav .right{display:contents}.tam{margin-left:auto;order:2}nav .links{order:3;width:100%}}
+@media(max-width:860px){nav .links a{font-size:14px}nav .wrap{flex-wrap:wrap;gap:4px 12px}nav .right{display:contents}.tam{margin-left:auto;order:2}nav .links{order:3;width:100%}}
 nav .links a{text-decoration:none;color:var(--soft);padding:12px 0;font-size:15px}
 nav .links a:hover{color:var(--ink)}
 .hero{border:0}
@@ -84,7 +84,7 @@ nav .links a:hover{color:var(--ink)}
 .map .cap{font:500 15px Inter,sans-serif;fill:var(--soft)}
 .map .box{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}
 .map a:hover .box,.map a:focus .box{stroke:var(--blue);stroke-width:2.5}
-.years{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;position:relative}
+.years{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;position:relative}
 .years::before{content:"";position:absolute;left:0;right:0;top:8px;border-top:2.5px dashed var(--line)}
 .years li{position:relative}
 .years i{display:block;width:18px;height:18px;border-radius:50%;border:2px solid var(--ink);background:var(--bg);margin-bottom:12px}
@@ -120,6 +120,11 @@ nav .links a:hover{color:var(--ink)}
 .certs a span{color:var(--soft);font-weight:500;font-size:15px}
 .certs a:hover span{color:var(--blue)}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--ink);color:var(--bg)}
+.comm-h{margin-top:36px}
+.comm{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:12px}
+.comm li{border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:flex;flex-direction:column}
+.comm a{text-decoration-color:var(--blue);text-underline-offset:4px}
+.comm span{color:var(--soft);font-size:15px}
 .grey{background:var(--band)}
 .big{font-size:clamp(21px,2.4vw,27px);line-height:1.4;font-weight:500;letter-spacing:-.015em}
 #links{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
@@ -158,7 +163,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
     <div>
       <h1 id="hi">Welcome.<br>Thank you for your precious time.</h1>
       <p class="lede"><span>I help banks and insurers build data and AI that is responsible, accountable and genuinely trusted.</span><span>My promise: your minute counts twice, yours plus mine. Take what helps.</span></p>
-      <ul class="roles"><li>Human Agent</li></ul>
+      <ul class="roles"><li>Human Agent</li><li>Platform Engineering</li></ul>
     </div>
     
   </div>
@@ -220,7 +225,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
     <h2 id="j-h">Journey</h2>
     <p class="soft">Founder. Architect. Author. One open project a year.</p>
     <ol class="years" id="years"></ol>
-    <p id="project-2027" class="read" style="margin-top:24px">Project 2027 starts here. Soon.</p>
+    <h3 class="comm-h">Communities</h3>
+    <ul class="comm" id="comm"></ul>
     
   </div>
 </section>
@@ -241,7 +247,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 </main>
 
 
-<footer><div class="wrap"><span>© 2026 Kumar Chinnakali · <a href="mailto:kumar.chinnakali@gmail.com">kumar.chinnakali@gmail.com</a></span><span>For AI agents: a plain summary is at <a href="/llms.txt">/llms.txt</a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 Kumar Chinnakali</span><span>For AI agents: a plain summary is at <a href="/llms.txt">/llms.txt</a></span></div></footer>
 
 <script>
 {
@@ -265,20 +271,26 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
     ['done','Happiest Neurons','Co-founder',''],
     ['done','Capgemini','Financial Services Insights & Data',''],
     ['done','Project 2025','The Human-in-Progress Letter','projects/project-2025-human-in-progress-letter.pdf'],
-    ['now','Project 2026','Shared on LinkedIn',''],
-    ['','Project 2027','Here, on this site','#project-2027']
+    ['now','Project 2026','Shared on LinkedIn','']
   ];
   document.getElementById('years').innerHTML = years.map(([c,t,d,u]) => `<li class="${c}"><i></i><b>${u?`<a href="${u}">${esc(t)}</a>`:esc(t)}</b><span>${esc(d)}</span></li>`).join('');
+  const comm = [
+    ['FINOS Ambassador','Fintech Open Source Foundation','https://www.credly.com/badges/c2991693-2412-45fd-861e-32552220ebe8'],
+    ['Chief Architect Network','Member',''],
+    ['Claude Atelier Community','Lead','']
+  ];
+  document.getElementById('comm').innerHTML = comm.map(([t,d,u]) => `<li>${u?`<a href="${u}" rel="noopener"><b>${esc(t)}</b></a>`:`<b>${esc(t)}</b>`}<span>${esc(d)}</span></li>`).join('');
   const notes = [
+    ['258','Is the coding interview dead?','insights/258-is-the-coding-interview-dead.pdf'],
     ['257','Open-weight or frontier: which model should run your workload?','insights/257-open-weight-or-frontier.pdf']
   ];
   document.getElementById('notes').innerHTML = notes.map(([n,t,u]) => `<article><span class="read">${esc(n)}.</span><h3>${u?`<a href="${u}" rel="noopener">${esc(t)}</a>`:esc(t)}</h3><span class="read">${u?'Read the PDF':'PDF coming soon'}</span></article>`).join('');
   const certs = [
+    ['Google Cloud Professional Agentic Architect','https://www.credly.com/badges/510788df-951a-4379-b1b1-e13947c7a0d8'],
     ['Claude Certified Architect – Professional','https://www.credly.com/badges/6ba082f1-883c-4158-a112-f3e566c24b86'],
     ['Claude Certified Architect – Foundations','https://www.credly.com/badges/205a73b8-b36e-41a4-806a-ab0c68bec89c'],
     ['Claude Certified Developer – Foundations','https://www.credly.com/badges/1dbcd7df-c92e-4dce-b5f9-8cabdeca8c02'],
     ['Claude Certified Associate – Foundations','https://www.credly.com/badges/8ca43ca1-9254-4231-b048-b4d508c2a83a'],
-    ['Google Cloud Professional Agentic Architect','https://www.credly.com/badges/510788df-951a-4379-b1b1-e13947c7a0d8']
   ];
   document.getElementById('certs').innerHTML = certs.map(([t,u]) => `<li><a href="${u}" rel="noopener">${esc(t)}<span>Verify on Credly</span></a></li>`).join('');
   const icon = {
