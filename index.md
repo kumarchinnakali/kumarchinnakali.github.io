@@ -30,7 +30,7 @@ One question per tile, answered in a short PDF.
 
 ## Journey
 
-One open project a year, shared on LinkedIn: Project 2025 ([The Human-in-Progress Letter](https://www.kumarchinnakali.com/projects/project-2025-human-in-progress-letter.pdf)), Project 2026, and onward. Music albums are next.
+One open project a year, shared on LinkedIn: Project 2025 ([The Human-in-Progress Letter](https://www.kumarchinnakali.com/projects/project-2025-human-in-progress-letter.pdf)), Project 2026 ([The Human-in-Progress Letter](https://www.kumarchinnakali.com/projects/project-2026-human-in-progress-letter.pdf), Dec 31, 2026), and onward. Music albums are next.
 
 ## Contact
 
