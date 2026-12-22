@@ -5,6 +5,7 @@ Welcome. Thank you for your precious time. Kumar Chinnakali Helping banks and in
 ## Failures
 
 - **Happiest Neurons:** I co-founded it, and it failed. We lost focus and didn't prioritise well. Lesson: choose fewer things, and finish them. I also left with great friends.
+- **My fifth Claude certification:** I didn't pass it. I prepared like a developer, but it asked me to think like an architect. Lesson: architect thinking is its own skill.
 
 ## Books
 
@@ -13,7 +14,7 @@ Welcome. Thank you for your precious time. Kumar Chinnakali Helping banks and in
 ## Conferences
 
 - MCP Dev Summit Toronto 2026, speaker ([badge](https://www.credly.com/badges/e4d6f9b6-b492-4684-b8c7-aa108ebf0373))
-- Wits Global Fintech Conference, South Africa
+- From Instructions to Entitlements: A Glass-Box AI Architecture for Reimagining Corporate Actions. 3rd Wits Global Fintech Conference, Cape Town, October 2026 ([conference](https://www.wits.ac.za/sef/fintech-hub/conferences/gfc2026/))
 - Azure for Everyone. [Speaker profile](https://sessionize.com/kumarchinnakali)
 
 ## Teaching

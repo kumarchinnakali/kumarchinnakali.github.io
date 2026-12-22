@@ -31,7 +31,7 @@
     "jobTitle": "Speaker, Author and Human Agent",
     "memberOf": [{"@type": "Organization", "name": "Fintech Open Source Foundation (FINOS)", "description": "Ambassador"}, {"@type": "Organization", "name": "Claude Atelier Community", "description": "Leader"}],
     "hasOccupation": {"@type": "Occupation", "name": "Author, speaker and teacher"},
-    "alternateName": "குமார் சின்னகாளி",
+    "alternateName": "குமார் சின்னக்காளி",
     "knowsAbout": ["Platform engineering", "Responsible AI", "Model Context Protocol", "Agentic AI", "Data and AI governance", "Banking", "Insurance", "Open source in financial services", "Teaching", "Storytelling"],
     "sameAs": ["https://www.linkedin.com/in/kumarchinnakali/", "https://x.com/kumarchinnakali", "https://www.instagram.com/kumarchinnakali/", "https://www.facebook.com/kumarchinnakali", "https://kumarchinnakali.medium.com/", "https://github.com/kumarchinnakali", "https://sessionize.com/kumarchinnakali"]
   }
@@ -147,14 +147,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   </g>
   <path d="M6 40V50H16" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="120" y="28" text-anchor="middle" dominant-baseline="central" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="19" letter-spacing="-.3" fill="currentColor">Kumar Chinnakali</text>
-</svg></a><div class="right"><div class="links"><a href="#failures">Failures</a><a href="#books">Books</a><a href="#conferences">Conferences</a><a href="#teaching">Teaching</a><a href="#insights">Insights</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div><span class="tam"><svg class="mark ta" viewBox="0 0 240 56" role="img" aria-label="குமார் சின்னகாளி (Kumar Chinnakali in Tamil)" lang="ta">
+</svg></a><div class="right"><div class="links"><a href="#failures">Failures</a><a href="#books">Books</a><a href="#conferences">Conferences</a><a href="#teaching">Teaching</a><a href="#insights">Insights</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div><span class="tam"><svg class="mark ta" viewBox="0 0 240 56" role="img" aria-label="குமார் சின்னக்காளி (Kumar Chinnakali in Tamil)" lang="ta">
   <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
     <path d="M234 38V6" stroke-dasharray="7 5 0 5"/>
     <path d="M234 6H6" stroke-dasharray="0 6"/>
     <path d="M6 6V50H216" stroke-dasharray="12 7"/>
   </g>
   <path d="M234 40V50H224" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="120" y="28" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans Tamil',system-ui,sans-serif" font-weight="700" font-size="17" fill="currentColor">குமார் சின்னகாளி</text>
+  <text x="120" y="28" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans Tamil',system-ui,sans-serif" font-weight="700" font-size="17" fill="currentColor">குமார் சின்னக்காளி</text>
 </svg></span></div></div></nav>
 
 <main id="top">
@@ -259,12 +259,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
     `<div class="book"><a class="cover" href="${u}" rel="noopener" aria-label="${esc(t)} cover"><small>The Little Book of</small><b>AI</b><b>Clarity.</b><em>108 simple sketches</em><i>Sharma · Chinnakali · Kumar</i></a><div><h3>${esc(t)}</h3><p>${esc(d)}</p><a class="read" href="${u}" rel="noopener">${esc(y)} · Get the book</a></div></div>`).join('');
   const talks = [
     ['MCP Dev Summit Toronto 2026','Speaker, The Linux Foundation','https://www.credly.com/badges/e4d6f9b6-b492-4684-b8c7-aa108ebf0373'],
-    ['Wits Global Fintech Conference','South Africa','https://www.wits.ac.za/sef/fintech-hub/'],
+    ['From Instructions to Entitlements: A Glass-Box AI Architecture for Reimagining Corporate Actions','3rd Wits Global Fintech Conference, Cape Town, October 2026','https://www.wits.ac.za/sef/fintech-hub/conferences/gfc2026/'],
     ['Azure for Everyone','Cloud basics for everyone','https://sessionize.com/kumarchinnakali']
   ];
   document.getElementById('talks').innerHTML = talks.map(([t,c,u]) => `<li><b>${esc(t)}</b><span>${esc(c)}</span><a class="read" href="${u}" rel="noopener">Details</a></li>`).join('');
   const fails = [
-    ['Happiest Neurons','I co-founded it. It failed: we lost focus.','Do fewer things, and finish them. I kept great friends.']
+    ['Happiest Neurons','I co-founded it. It failed: we lost focus.','Do fewer things, and finish them. I kept great friends.'],
+    ['My fifth Claude certification','I didn’t pass it. I prepared like a developer, but it asked me to think like an architect.','Architect thinking is its own skill. Practise it on purpose.']
   ];
   document.getElementById('fails').innerHTML = fails.map(([t,w,l]) => `<article><h3>${esc(t)}</h3><p>${esc(w)}</p><p><b>Lesson:</b> ${esc(l)}</p></article>`).join('');
   const years = [
