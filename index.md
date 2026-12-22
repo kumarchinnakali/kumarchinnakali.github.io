@@ -5,7 +5,7 @@ Welcome. Thank you for your precious time. Kumar Chinnakali Helping banks and in
 ## Failures
 
 - **Happiest Neurons:** I co-founded it, and it failed. We lost focus and didn't prioritise well. Lesson: choose fewer things, and finish them. I also left with great friends.
-- **My fifth Claude certification:** I didn't pass it. I prepared like a developer, but it asked me to think like an architect. Lesson: architect thinking is its own skill.
+- **My fifth Claude certification:** I didn't pass Claude Certified Developer – Professional. I prepared like an architect, but it asked me to think like a developer. Lesson: developer thinking is its own skill.
 
 ## Books
 
