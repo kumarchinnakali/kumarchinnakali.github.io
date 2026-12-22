@@ -1,6 +1,6 @@
 # Kumar Chinnakali
 
-Welcome. Thank you for your precious time. Kumar Chinnakali Helping banks and insurers build data and artificial intelligence that is responsible, accountable, and genuinely trusted. Leading Claude Atelier Community. Fintech Open Source Foundation Ambassador. Speaker & Author. Each section is short. Take what helps.
+Welcome. Thank you for your precious time. Kumar Chinnakali Helping banks and insurers build data and artificial intelligence that is responsible, accountable, and genuinely trusted. Driving Claude Atelier Community. Fintech Open Source Foundation Ambassador. Speaker & Author. Each section is short. Take what helps.
 
 ## Failures
 
@@ -19,7 +19,7 @@ Welcome. Thank you for your precious time. Kumar Chinnakali Helping banks and in
 
 ## Teaching
 
-One-to-one, premium guidance for Claude certifications (Kumar holds Claude Certified Architect – Professional and Foundations, Developer – Foundations, Associate – Foundations) and Google Cloud Professional Agentic Architect. Contact: kumar.chinnakali@gmail.com
+One-to-one, premium guidance for Claude certifications (Kumar holds Claude Certified Architect – Professional and Foundations, Developer – Foundations, Associate – Foundations) and Google Cloud Professional Agentic Architect. Also holds AI Economics Fundamentals 2026 (The Linux Foundation, [badge](https://www.credly.com/badges/bd87ba92-52f4-427b-84f8-5ae5c1882098)). Contact: kumar.chinnakali@gmail.com
 
 ## Insights Nexus
 
