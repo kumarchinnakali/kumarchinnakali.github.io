@@ -32,7 +32,7 @@ One question per tile, answered in a short PDF.
 
 Software Engineer. Software Architect. Author. Teacher.
 
-Roots and learning: 1979, R Puduppatti (where it began). 1999–2002, PSG College of Arts and Science, BSc Physics. 2002–2005, SRM University, Master of Computer Applications.
+Roots and Learning: 1979, R Puduppatti (where it began). 1993–1999, Eden Gardens Matric School. 1999–2002, PSG College of Arts and Science, BSc Physics. 2002–2005, SRM University, Master of Computer Applications.
 
 Work: 2006 Covansys, Software Engineer. 2008 Infinite Computer Solutions, Software Engineer. 2010 Tata Consultancy Services, System Engineer. 2012 Infosys, Technology Analyst. 2014 Capgemini, Technical Lead. 2018 Knowledge Lens, Practice Lead. 2021 to today: Capgemini, Function Lead, Financial Services Insights & Data (current).
 
