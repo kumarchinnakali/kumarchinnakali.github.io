@@ -5,11 +5,11 @@ Welcome. Thank you for your precious time. Kumar Chinnakali Helping banks and in
 ## Failures
 
 - **Happiest Neurons:** I co-founded it, and it failed. We lost focus and didn't prioritise well. Lesson: choose fewer things, and finish them. I also left with great friends.
-- **My fifth Claude certification:** I didn't pass Claude Certified Developer – Professional. I prepared like an architect, but it asked me to think like a developer. Lesson: developer thinking is its own skill.
+- **The exam I didn't pass:** Claude Certified Developer – Professional. I prepared like an architect. It asked me to think like a developer. Lesson: developer thinking is its own skill.
 
 ## Books
 
-- [The Little Book of AI Clarity](https://www.amazon.ca/dp/B0HG813MNC) (2026): 108 simple sketches to understand agents, multi-agents and the future of intelligence. With Ajay Sharma and Anuja Kumar.
+- [The Little Book of AI Clarity](https://www.amazon.ca/dp/B0HG813MNC) (2026): 108 simple sketches to understand agents, multi-agents and the future of intelligence. Written with my daughter Anuja Kumar and Ajay Sharma.
 
 ## Conferences
 
@@ -30,7 +30,15 @@ One question per tile, answered in a short PDF.
 
 ## Journey
 
-One open project a year, shared on LinkedIn: Project 2025 ([The Human-in-Progress Letter](https://www.kumarchinnakali.com/projects/project-2025-human-in-progress-letter.pdf)), Project 2026 ([The Human-in-Progress Letter](https://www.kumarchinnakali.com/projects/project-2026-human-in-progress-letter.pdf), Dec 31, 2026), and onward. Music albums are next.
+Software Engineer. Software Architect. Author. Teacher.
+
+Roots and learning: 1979, R Puduppatti (where it began). 1999–2002, PSG College of Arts and Science, BSc Physics. 2002–2005, SRM University, Master of Computer Applications.
+
+Work: 2006 Covansys, Software Engineer. 2008 Infinite Computer Solutions, Software Engineer. 2010 Tata Consultancy Services, System Engineer. 2012 Infosys, Technology Analyst. 2014 Capgemini, Technical Lead. 2018 Knowledge Lens, Practice Lead. 2021 to today: Capgemini, Function Lead, Financial Services Insights & Data (current).
+
+Building: 2009–2014 Chila Universe, Co-Founder. 2015–2019 Data Ottam, Co-Founder. 2019–2024 Happiest Neurons, Co-Founder. 2024–2025 Orcinus Orca, Co-Founder. 2026 to today: Thinnai, Founder, a teaching and training company (current).
+
+Yearly letters: Project 2025 ([The Human-in-Progress Letter](https://www.kumarchinnakali.com/projects/project-2025-human-in-progress-letter.pdf)), Project 2026 ([The Human-in-Progress Letter](https://www.kumarchinnakali.com/projects/project-2026-human-in-progress-letter.pdf), Dec 31, 2026), and onward. Music albums are next.
 
 ## Contact
 

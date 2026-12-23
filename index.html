@@ -1,10 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kumar Chinnakali</title>
-<meta name="claude:search" content="A calm, black and white personal website for Kumar Chinnakali, who helps banks and insurers build responsible, trusted data and AI. The logo is the name in a rectangle with one solid blue corner and three dotted line styles for its sides. Sections cover failures, books, conferences, teaching, short insights and a journey timeline. Also known as a personal homepage, author and speaker site or executive profile.">
+<meta name="claude:search" content="A calm, black and white personal website for Kumar Chinnakali, who helps banks and insurers build responsible, trusted data and AI. The logo is the name in a rectangle with one solid blue corner and three dotted line styles for its sides. Sections cover failures, books, conferences, teaching, short insights and communities and a journey road map from 1979. Also known as a personal homepage, author and speaker site or executive profile.">
 <meta name="description" content="Helping banks and insurers build data and artificial intelligence that is responsible, accountable, and genuinely trusted. Driving Claude Atelier Community. Fintech Open Source Foundation Ambassador. Speaker &amp; Author.">
 <link rel="canonical" href="https://www.kumarchinnakali.com/">
 <link rel="alternate" type="text/markdown" href="/index.md">
@@ -33,12 +32,13 @@
     "hasOccupation": {"@type": "Occupation", "name": "Author, speaker and teacher"},
     "alternateName": "குமார் சின்னக்காளி",
     "knowsAbout": ["Platform engineering", "Responsible AI", "Model Context Protocol", "Agentic AI", "Data and AI governance", "Banking", "Insurance", "Open source in financial services", "Teaching", "Storytelling"],
+    "alumniOf": [{"@type": "CollegeOrUniversity", "name": "PSG College of Arts and Science"}, {"@type": "CollegeOrUniversity", "name": "SRM University"}],
     "sameAs": ["https://www.linkedin.com/in/kumarchinnakali/", "https://x.com/kumarchinnakali", "https://www.instagram.com/kumarchinnakali/", "https://www.facebook.com/kumarchinnakali", "https://kumarchinnakali.medium.com/", "https://github.com/kumarchinnakali", "https://sessionize.com/kumarchinnakali", "https://bsky.app/profile/kumarchinnakali.bsky.social", "https://mastodon.social/@kumarchinnakali"]
   }
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Noto+Sans+Tamil:wght@700&amp;display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0a0a);--ink:light-dark(#0a0a0a,#f5f5f5);--soft:light-dark(#5c5c5c,#a3a3a3);--band:light-dark(#f5f5f5,#141414);--line:light-dark(#e4e4e4,#262626);--blue:#2563eb}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -121,7 +121,20 @@ nav .links a:hover{color:var(--ink)}
 .certs a span{color:var(--soft);font-weight:500;font-size:15px}
 .certs a:hover span{color:var(--blue)}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--ink);color:var(--bg)}
-.comm-h{margin-top:36px}
+.road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:28px}
+.lane h3{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);font-weight:600;margin:0 0 14px}
+.lane ol{list-style:none;margin:0;padding:0 0 0 22px;border-left:2.5px dotted var(--line)}
+.lane.work ol{border-left-style:dashed}.lane.build ol{border-left:2.5px dashed var(--line)}
+.lane li{position:relative;padding:0 0 18px}
+.lane li::before{content:"";position:absolute;left:-31px;top:3px;width:12px;height:12px;border-radius:50%;border:2px solid var(--ink);background:var(--bg)}
+.lane li.now::before{background:var(--blue);border-color:var(--blue)}
+.lane small{display:block;color:var(--soft);font-size:13px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.lane li.now small{color:var(--blue);font-weight:600}
+.lane b{display:block;line-height:1.35}
+.lane span{color:var(--soft);font-size:15px}
+.letters{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;margin-top:12px;padding-top:18px;border-top:1px solid var(--line)}
+.letters a{text-decoration-color:var(--blue);text-underline-offset:4px}
+@media(max-width:820px){.road{grid-template-columns:minmax(0,1fr);gap:8px}}
 .comm{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:12px}
 .comm li{border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:flex;flex-direction:column}
 .comm a{text-decoration-color:var(--blue);text-underline-offset:4px}
@@ -142,19 +155,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 
 <nav aria-label="Main"><div class="wrap"><a href="#top" aria-label="Kumar Chinnakali, home"><svg class="mark" viewBox="0 0 240 56" role="img" aria-label="Kumar Chinnakali">
   <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
-    <path d="M6 38V6" stroke-dasharray="7 5 0 5"/>
-    <path d="M6 6H234" stroke-dasharray="0 6"/>
-    <path d="M234 6V50H24" stroke-dasharray="12 7"/>
+    <path d="M6 38V6" stroke-dasharray="7 5 0 5"></path>
+    <path d="M6 6H234" stroke-dasharray="0 6"></path>
+    <path d="M234 6V50H24" stroke-dasharray="12 7"></path>
   </g>
-  <path d="M6 40V50H16" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6 40V50H16" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
   <text x="120" y="28" text-anchor="middle" dominant-baseline="central" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="19" letter-spacing="-.3" fill="currentColor">Kumar Chinnakali</text>
-</svg></a><div class="right"><div class="links"><a href="#failures">Failures</a><a href="#books">Books</a><a href="#conferences">Conferences</a><a href="#teaching">Teaching</a><a href="#insights">Insights</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div><span class="tam"><svg class="mark ta" viewBox="0 0 240 56" role="img" aria-label="குமார் சின்னக்காளி (Kumar Chinnakali in Tamil)" lang="ta">
+</svg></a><div class="right"><div class="links"><a href="#failures">Failures</a><a href="#books">Books</a><a href="#conferences">Conferences</a><a href="#teaching">Teaching</a><a href="#insights">Insights</a><a href="#communities">Communities</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div><span class="tam"><svg class="mark ta" viewBox="0 0 240 56" role="img" aria-label="குமார் சின்னக்காளி (Kumar Chinnakali in Tamil)" lang="ta">
   <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
-    <path d="M234 38V6" stroke-dasharray="7 5 0 5"/>
-    <path d="M234 6H6" stroke-dasharray="0 6"/>
-    <path d="M6 6V50H216" stroke-dasharray="12 7"/>
+    <path d="M234 38V6" stroke-dasharray="7 5 0 5"></path>
+    <path d="M234 6H6" stroke-dasharray="0 6"></path>
+    <path d="M6 6V50H216" stroke-dasharray="12 7"></path>
   </g>
-  <path d="M234 40V50H224" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M234 40V50H224" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
   <text x="120" y="28" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans Tamil',system-ui,sans-serif" font-weight="700" font-size="17" fill="currentColor">குமார் சின்னக்காளி</text>
 </svg></span></div></div></nav>
 
@@ -166,7 +179,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
       <p class="lede"><span>I help banks and insurers build data and AI that is responsible, accountable and genuinely trusted.</span><span>My promise: your minute counts twice, yours plus mine. Take what helps.</span></p>
       <ul class="roles"><li>Human Agent</li></ul>
     </div>
-    <figure class="photo"><img src="images/canada-goose.jpg" width="1169" height="780" alt="A Canada goose standing on green grass in warm evening light" decoding="async"></figure>
+    <figure class="photo"><img src="images/canada-goose-bw.jpg" width="1169" height="780" alt="A Canada goose standing on green grass in warm evening light" decoding="async"></figure>
   </div>
 </section>
 
@@ -174,7 +187,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   <div class="wrap">
     <h2 id="fail-h">Failures</h2>
     <p class="soft">What didn't work, and what it taught me.</p>
-    <div class="notes" id="fails"></div>
+    <div class="notes" id="fails"><article><h3>Happiest Neurons</h3><p>I co-founded it. It failed: we lost focus.</p><p><b>Lesson:</b> Do fewer things, and finish them. I kept great friends.</p></article><article><h3>The exam I didn’t pass</h3><p>Claude Certified Developer – Professional. I prepared like an architect. It asked me to think like a developer.</p><p><b>Lesson:</b> Developer thinking is its own skill. Practise it on purpose.</p></article></div>
     
   </div>
 </section>
@@ -183,7 +196,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   <div class="wrap">
     <h2 id="books-h">Books</h2>
     <p class="soft">Big ideas, made simple.</p>
-    <div class="books" id="booklist"></div>
+    <div class="books" id="booklist"><div class="book"><a class="cover" href="https://www.amazon.ca/dp/B0HG813MNC" rel="noopener" aria-label="The Little Book of AI Clarity cover"><small>The Little Book of</small><b>AI</b><b>Clarity.</b><em>108 simple sketches</em><i>Sharma · Chinnakali · Kumar</i></a><div><h3>The Little Book of AI Clarity</h3><p>108 simple sketches on agents, multi-agents and the future of intelligence. Written with my daughter Anuja Kumar and Ajay Sharma.</p><a class="read" href="https://www.amazon.ca/dp/B0HG813MNC" rel="noopener">2026 · Get the book</a></div></div></div>
     
   </div>
 </section>
@@ -192,7 +205,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   <div class="wrap">
     <h2 id="conf-h">Conferences</h2>
     <p class="soft">The talk starts the conversation.</p>
-    <ul class="list" id="talks"></ul>
+    <ul class="list" id="talks"><li><b>MCP Dev Summit Toronto 2026</b><span>Speaker, The Linux Foundation</span><a class="read" href="https://www.credly.com/badges/e4d6f9b6-b492-4684-b8c7-aa108ebf0373" rel="noopener">Details</a></li><li><b>From Instructions to Entitlements: A Glass-Box AI Architecture for Reimagining Corporate Actions</b><span>3rd Wits Global Fintech Conference, Cape Town, October 2026</span><a class="read" href="https://www.wits.ac.za/sef/fintech-hub/conferences/gfc2026/" rel="noopener">Details</a></li><li><b>Azure for Everyone</b><span>Cloud basics for everyone</span><a class="read" href="https://sessionize.com/kumarchinnakali" rel="noopener">Details</a></li></ul>
     
   </div>
 </section>
@@ -203,11 +216,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
     <div class="two">
       <div>
         <p class="big">Guidance for Claude and Google Cloud agentic certifications.</p>
-        <p class="soft">I've walked this path, and I'll walk it with you. Your journey stays your own.</p>
+        <p class="soft">I’ve walked this path. I’ll walk it with you.</p>
         <p><a class="btn" href="mailto:kumar.chinnakali@gmail.com?subject=One-to-one%20certification%20guidance">Book a session</a></p>
         <p class="read">One-to-one, premium, on your schedule.</p>
       </div>
-      <ul class="certs" id="certs"></ul>
+      <ul class="certs" id="certs"><li><a href="https://www.credly.com/badges/510788df-951a-4379-b1b1-e13947c7a0d8" rel="noopener">Google Cloud Professional Agentic Architect<span>Verify</span></a></li><li><a href="https://www.credly.com/badges/6ba082f1-883c-4158-a112-f3e566c24b86" rel="noopener">Claude Certified Architect – Professional<span>Verify</span></a></li><li><a href="https://www.credly.com/badges/205a73b8-b36e-41a4-806a-ab0c68bec89c" rel="noopener">Claude Certified Architect – Foundations<span>Verify</span></a></li><li><a href="https://www.credly.com/badges/1dbcd7df-c92e-4dce-b5f9-8cabdeca8c02" rel="noopener">Claude Certified Developer – Foundations<span>Verify</span></a></li><li><a href="https://www.credly.com/badges/8ca43ca1-9254-4231-b048-b4d508c2a83a" rel="noopener">Claude Certified Associate – Foundations<span>Verify</span></a></li><li><a href="https://www.credly.com/badges/bd87ba92-52f4-427b-84f8-5ae5c1882098" rel="noopener">AI Economics Fundamentals 2026, The Linux Foundation<span>Verify</span></a></li></ul>
     </div>
   </div>
 </section>
@@ -216,19 +229,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   <div class="wrap">
     <h2 id="ins-h">Insights Nexus</h2>
     <p class="soft">One question. One short PDF.</p>
-    <div class="notes" id="notes"></div>
+    <div class="notes" id="notes"><article><span class="read">258.</span><h3><a href="insights/258-is-the-coding-interview-dead.pdf" rel="noopener">Is the coding interview dead?</a></h3><span class="read">Read the PDF</span></article><article><span class="read">257.</span><h3><a href="insights/257-open-weight-or-frontier.pdf" rel="noopener">Open-weight or frontier: which model should run your workload?</a></h3><span class="read">Read the PDF</span></article></div>
     
+  </div>
+</section>
+
+<section id="communities" class="band" aria-labelledby="cm-h">
+  <div class="wrap">
+    <h2 id="cm-h">Communities</h2>
+    <p class="soft">Circles, not audiences. Everyone gives. Everyone grows.</p>
+    <ul class="comm" id="comm"><li><a href="https://www.credly.com/badges/c2991693-2412-45fd-861e-32552220ebe8" rel="noopener"><b>FINOS Ambassador</b></a><span>Fintech Open Source Foundation</span></li><li><a href="https://chiefarchitectnetwork.com/" rel="noopener"><b>Chief Architect Network</b></a><span>Member</span></li><li><b>Claude Atelier Community</b><span>Driver, a Capgemini Financial Services Insights &amp; Data initiative</span></li><li><b>FINOS Forge</b><span>A Capgemini Financial Services Insights &amp; Data initiative for Fintech Open Source Foundation projects deployment</span></li></ul>
   </div>
 </section>
 
 <section id="journey" class="band" aria-labelledby="j-h">
   <div class="wrap">
     <h2 id="j-h">Journey</h2>
-    <p class="soft">Founder. Architect. Author. One open project a year.</p>
-    <ol class="years" id="years"></ol>
-    <h3 class="comm-h">Communities</h3>
-    <ul class="comm" id="comm"></ul>
-    
+    <p class="soft">Software Engineer. Software Architect. Author. Teacher.</p>
+    <div class="road" id="road"><div class="lane roots"><h3>Roots and learning</h3><ol><li class=""><small>1979</small><b>R Puduppatti</b><span>Where it began</span></li><li class=""><small>1999 – 2002</small><b>PSG College of Arts and Science</b><span>BSc Physics</span></li><li class=""><small>2002 – 2005</small><b>SRM University</b><span>Master of Computer Applications</span></li></ol></div><div class="lane work"><h3>Work</h3><ol><li class=""><small>2006</small><b>Covansys</b><span>Software Engineer</span></li><li class=""><small>2008</small><b>Infinite Computer Solutions</b><span>Software Engineer</span></li><li class=""><small>2010</small><b>Tata Consultancy Services</b><span>System Engineer</span></li><li class=""><small>2012</small><b>Infosys</b><span>Technology Analyst</span></li><li class=""><small>2014</small><b>Capgemini</b><span>Technical Lead</span></li><li class=""><small>2018</small><b>Knowledge Lens</b><span>Practice Lead</span></li><li class="now"><small>2021 – today</small><b>Capgemini</b><span>Function Lead, Financial Services Insights &amp; Data</span></li></ol></div><div class="lane build"><h3>Building</h3><ol><li class=""><small>2009 – 2014</small><b>Chila Universe</b><span>Co-Founder</span></li><li class=""><small>2015 – 2019</small><b>Data Ottam</b><span>Co-Founder</span></li><li class=""><small>2019 – 2024</small><b>Happiest Neurons</b><span>Co-Founder</span></li><li class=""><small>2024 – 2025</small><b>Orcinus Orca</b><span>Co-Founder</span></li><li class="now"><small>2026 – today</small><b>Thinnai</b><span>Founder, a teaching and training company</span></li></ol></div></div>
+    <div class="letters"><b>Yearly letters</b><a href="projects/project-2026-human-in-progress-letter.pdf">Project 2026: The Human-in-Progress Letter</a><a href="projects/project-2025-human-in-progress-letter.pdf">Project 2025: The Human-in-Progress Letter</a></div>
   </div>
 </section>
 
@@ -240,7 +259,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
       <a class="mail" href="mailto:kumar.chinnakali@gmail.com">kumar.chinnakali@gmail.com</a>
     </div>
     <div>
-      <div id="links"></div>
+      <div id="links"><a href="https://www.linkedin.com/in/kumarchinnakali/" rel="me noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4v4H4zM4 9h4v12H4zM10 9h4v2c.6-1.1 2-2.3 4.2-2.3C21 8.7 22 10.6 22 14v7h-4v-6.3c0-1.6-.4-2.9-2-2.9s-2.2 1.3-2.2 2.9V21h-4z"></path></svg></a><a href="https://x.com/kumarchinnakali" rel="me noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h5l4.5 6.2L18 3h3l-7 8 7.5 10h-5l-4.9-6.6L5.8 21H3l7.4-8.4z"></path></svg></a><a href="https://www.instagram.com/kumarchinnakali/" rel="me noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 5.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"></path></svg></a><a href="https://www.facebook.com/kumarchinnakali" rel="me noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v7h4v-7h3l.5-4h-3.5V9c0-.6.4-1 1-1z"></path></svg></a><a href="https://kumarchinnakali.medium.com/" rel="me noopener" aria-label="Medium" title="Medium"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h3l5 10 5-10h3v12h-2.5V10l-4.5 9h-2L4.5 10v8H2z"></path></svg></a><a href="https://github.com/kumarchinnakali" rel="me noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"></path></svg></a><a href="https://bsky.app/profile/kumarchinnakali.bsky.social" rel="me noopener" aria-label="Bluesky" title="Bluesky"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"></path></svg></a><a href="https://mastodon.social/@kumarchinnakali" rel="me noopener" aria-label="Mastodon" title="Mastodon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"></path></svg></a></div>
       
     </div>
   </div>
@@ -250,68 +269,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 
 <footer><div class="wrap"><span>© 2026 Kumar Chinnakali</span><span>For AI agents: a plain summary is at <a href="/llms.txt">/llms.txt</a></span></div></footer>
 
-<script>
-{
-  const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const books = [
-    ['The Little Book of AI Clarity','108 simple sketches on agents, multi-agents and the future of intelligence. With Ajay Sharma and Anuja Kumar.','2026','https://www.amazon.ca/dp/B0HG813MNC']
-  ];
-  document.getElementById('booklist').innerHTML = books.map(([t,d,y,u]) =>
-    `<div class="book"><a class="cover" href="${u}" rel="noopener" aria-label="${esc(t)} cover"><small>The Little Book of</small><b>AI</b><b>Clarity.</b><em>108 simple sketches</em><i>Sharma · Chinnakali · Kumar</i></a><div><h3>${esc(t)}</h3><p>${esc(d)}</p><a class="read" href="${u}" rel="noopener">${esc(y)} · Get the book</a></div></div>`).join('');
-  const talks = [
-    ['MCP Dev Summit Toronto 2026','Speaker, The Linux Foundation','https://www.credly.com/badges/e4d6f9b6-b492-4684-b8c7-aa108ebf0373'],
-    ['From Instructions to Entitlements: A Glass-Box AI Architecture for Reimagining Corporate Actions','3rd Wits Global Fintech Conference, Cape Town, October 2026','https://www.wits.ac.za/sef/fintech-hub/conferences/gfc2026/'],
-    ['Azure for Everyone','Cloud basics for everyone','https://sessionize.com/kumarchinnakali']
-  ];
-  document.getElementById('talks').innerHTML = talks.map(([t,c,u]) => `<li><b>${esc(t)}</b><span>${esc(c)}</span><a class="read" href="${u}" rel="noopener">Details</a></li>`).join('');
-  const fails = [
-    ['Happiest Neurons','I co-founded it. It failed: we lost focus.','Do fewer things, and finish them. I kept great friends.'],
-    ['My fifth Claude certification','I didn’t pass Claude Certified Developer – Professional. I prepared like an architect, but it asked me to think like a developer.','Developer thinking is its own skill. Practise it on purpose.']
-  ];
-  document.getElementById('fails').innerHTML = fails.map(([t,w,l]) => `<article><h3>${esc(t)}</h3><p>${esc(w)}</p><p><b>Lesson:</b> ${esc(l)}</p></article>`).join('');
-  const years = [
-    ['done','Happiest Neurons','Co-founder',''],
-    ['done','Capgemini','Financial Services Insights & Data',''],
-    ['done','Project 2025','The Human-in-Progress Letter','projects/project-2025-human-in-progress-letter.pdf'],
-    ['now','Project 2026','The Human-in-Progress Letter','projects/project-2026-human-in-progress-letter.pdf']
-  ];
-  document.getElementById('years').innerHTML = years.map(([c,t,d,u]) => `<li class="${c}"><i></i><b>${u?`<a href="${u}">${esc(t)}</a>`:esc(t)}</b><span>${esc(d)}</span></li>`).join('');
-  const comm = [
-    ['FINOS Ambassador','Fintech Open Source Foundation','https://www.credly.com/badges/c2991693-2412-45fd-861e-32552220ebe8'],
-    ['Chief Architect Network','Member','https://chiefarchitectnetwork.com/'],
-    ['Claude Atelier Community','Driver, a Capgemini Financial Services Insights & Data initiative',''],
-    ['FINOS Forge','A Capgemini Financial Services Insights & Data initiative for Fintech Open Source Foundation projects deployment','']
-  ];
-  document.getElementById('comm').innerHTML = comm.map(([t,d,u]) => `<li>${u?`<a href="${u}" rel="noopener"><b>${esc(t)}</b></a>`:`<b>${esc(t)}</b>`}<span>${esc(d)}</span></li>`).join('');
-  const notes = [
-    ['258','Is the coding interview dead?','insights/258-is-the-coding-interview-dead.pdf'],
-    ['257','Open-weight or frontier: which model should run your workload?','insights/257-open-weight-or-frontier.pdf']
-  ];
-  document.getElementById('notes').innerHTML = notes.map(([n,t,u]) => `<article><span class="read">${esc(n)}.</span><h3>${u?`<a href="${u}" rel="noopener">${esc(t)}</a>`:esc(t)}</h3><span class="read">${u?'Read the PDF':'PDF coming soon'}</span></article>`).join('');
-  const certs = [
-    ['Google Cloud Professional Agentic Architect','https://www.credly.com/badges/510788df-951a-4379-b1b1-e13947c7a0d8'],
-    ['Claude Certified Architect – Professional','https://www.credly.com/badges/6ba082f1-883c-4158-a112-f3e566c24b86'],
-    ['Claude Certified Architect – Foundations','https://www.credly.com/badges/205a73b8-b36e-41a4-806a-ab0c68bec89c'],
-    ['Claude Certified Developer – Foundations','https://www.credly.com/badges/1dbcd7df-c92e-4dce-b5f9-8cabdeca8c02'],
-    ['Claude Certified Associate – Foundations','https://www.credly.com/badges/8ca43ca1-9254-4231-b048-b4d508c2a83a'],
-    ['AI Economics Fundamentals 2026, The Linux Foundation','https://www.credly.com/badges/bd87ba92-52f4-427b-84f8-5ae5c1882098'],
-  ];
-  document.getElementById('certs').innerHTML = certs.map(([t,u]) => `<li><a href="${u}" rel="noopener">${esc(t)}<span>Verify on Credly</span></a></li>`).join('');
-  const icon = {
-    LinkedIn:'<path d="M4 3h4v4H4zM4 9h4v12H4zM10 9h4v2c.6-1.1 2-2.3 4.2-2.3C21 8.7 22 10.6 22 14v7h-4v-6.3c0-1.6-.4-2.9-2-2.9s-2.2 1.3-2.2 2.9V21h-4z"/>',
-    X:'<path d="M3 3h5l4.5 6.2L18 3h3l-7 8 7.5 10h-5l-4.9-6.6L5.8 21H3l7.4-8.4z"/>',
-    Instagram:'<path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 5.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>',
-    YouTube:'<path d="M22 8.2c-.2-1.6-1.3-2.7-2.9-2.9C16.6 5 12 5 12 5s-4.6 0-7.1.3C3.3 5.5 2.2 6.6 2 8.2 1.8 9.8 1.8 12 1.8 12s0 2.2.2 3.8c.2 1.6 1.3 2.7 2.9 2.9C7.4 19 12 19 12 19s4.6 0 7.1-.3c1.6-.2 2.7-1.3 2.9-2.9.2-1.6.2-3.8.2-3.8s0-2.2-.2-3.8zM10 15V9l5.2 3z"/>',
-    Medium:'<path d="M2 6h3l5 10 5-10h3v12h-2.5V10l-4.5 9h-2L4.5 10v8H2z"/>',
-    GitHub:'<path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/>'
-  };
-  icon.Facebook = '<path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v7h4v-7h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/>';
-  icon.Bluesky = '<path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/>';
-  icon.Mastodon = '<path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/>';
-  const links = [['LinkedIn','https://www.linkedin.com/in/kumarchinnakali/'],['X','https://x.com/kumarchinnakali'],['Instagram','https://www.instagram.com/kumarchinnakali/'],['Facebook','https://www.facebook.com/kumarchinnakali'],['Medium','https://kumarchinnakali.medium.com/'],['GitHub','https://github.com/kumarchinnakali'],['Bluesky','https://bsky.app/profile/kumarchinnakali.bsky.social'],['Mastodon','https://mastodon.social/@kumarchinnakali']];
-  document.getElementById('links').innerHTML = links.map(([n,u]) =>
-    `<a href="${u}" rel="me noopener" aria-label="${n}" title="${n}"><svg viewBox="0 0 24 24" aria-hidden="true">${icon[n]}</svg></a>`).join('');
-}
-</script>
-</body>
-</html>
+
+
+
+</body></html>

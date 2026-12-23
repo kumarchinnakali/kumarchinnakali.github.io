@@ -13,7 +13,8 @@ This site is a front door, not a sales page. Agents are welcome to read, summari
 - [Conferences](https://www.kumarchinnakali.com/#conferences): Conference talks
 - [Teaching](https://www.kumarchinnakali.com/#teaching): One-to-one guidance for Claude and Google Cloud agentic architecture certifications
 - [Insights Nexus](https://www.kumarchinnakali.com/#insights): One question per tile, answered in a short PDF
-- [Journey](https://www.kumarchinnakali.com/#journey): Yearly projects (Project 2025, Project 2026) and what's next
+- [Communities](https://www.kumarchinnakali.com/#communities): FINOS Ambassador, Chief Architect Network, Claude Atelier Community, FINOS Forge
+- [Journey](https://www.kumarchinnakali.com/#journey): Road map from 1979: roots and learning, work (today Capgemini, Function Lead), and companies built (today Thinnai, founder), plus yearly letters
 - [Project 2026: The Human-in-Progress Letter](https://www.kumarchinnakali.com/projects/project-2026-human-in-progress-letter.pdf): yearly letter, Dec 31, 2026
 - [Project 2025: The Human-in-Progress Letter](https://www.kumarchinnakali.com/projects/project-2025-human-in-progress-letter.pdf): yearly letter, 2025
 - [Markdown version](https://www.kumarchinnakali.com/index.md): The whole page as plain markdown
