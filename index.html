@@ -135,10 +135,12 @@ nav .links a:hover{color:var(--ink)}
 .letters{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;margin-top:12px;padding-top:18px;border-top:1px solid var(--line)}
 .letters a{text-decoration-color:var(--blue);text-underline-offset:4px}
 @media(max-width:820px){.road{grid-template-columns:minmax(0,1fr);gap:8px}}
-.comm{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:12px}
+.comm{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
 .comm li{border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:flex;flex-direction:column}
 .comm a{text-decoration-color:var(--blue);text-underline-offset:4px}
 .comm span{color:var(--soft);font-size:15px}
+.comm .logo{height:56px;width:auto;max-width:220px;object-fit:contain;object-position:left;margin-bottom:12px}
+@media(prefers-color-scheme:dark){.comm .logo{filter:invert(1)}}
 .grey{background:var(--band)}
 .big{font-size:clamp(21px,2.4vw,27px);line-height:1.4;font-weight:500;letter-spacing:-.015em}
 #links{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
@@ -238,7 +240,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   <div class="wrap">
     <h2 id="cm-h">Communities</h2>
     <p class="soft">Circles, not audiences. Everyone gives. Everyone grows.</p>
-    <ul class="comm" id="comm"><li><a href="https://www.credly.com/badges/c2991693-2412-45fd-861e-32552220ebe8" rel="noopener"><b>FINOS Ambassador</b></a><span>Fintech Open Source Foundation</span></li><li><a href="https://chiefarchitectnetwork.com/" rel="noopener"><b>Chief Architect Network</b></a><span>Member</span></li><li><b>Claude Atelier Community</b><span>Driver, a Capgemini Financial Services Insights &amp; Data initiative</span></li><li><b>FINOS Forge</b><span>A Capgemini Financial Services Insights &amp; Data initiative for Fintech Open Source Foundation projects deployment</span></li></ul>
+    <ul class="comm" id="comm"><li><a href="https://www.credly.com/badges/c2991693-2412-45fd-861e-32552220ebe8" rel="noopener"><b>FINOS Ambassador</b></a><span>Fintech Open Source Foundation</span></li><li><img class="logo" src="images/logos/chief-architect-network.png" alt="" height="56" loading="lazy"><a href="https://chiefarchitectnetwork.com/" rel="noopener"><b>Chief Architect Network</b></a><span>Member</span></li><li><img class="logo" src="images/logos/talent-quest-for-india.png" alt="" height="56" loading="lazy"><a href="https://talentquestforindia.org/" rel="noopener"><b>Talent Quest for India Trust</b></a><span>Teacher and trainer, Cloud Computing and Google Cloud</span></li><li><img class="logo" src="images/logos/global-mentorship-initiative.png" alt="" height="56" loading="lazy"><a href="https://globalmentorship.org/" rel="noopener"><b>Global Mentorship Initiative</b></a><span>Member</span></li><li><b>Claude Atelier Community</b><span>Driver, a Capgemini Financial Services Insights &amp; Data initiative</span></li><li><b>FINOS Forge</b><span>A Capgemini Financial Services Insights &amp; Data initiative for Fintech Open Source Foundation projects deployment</span></li></ul>
   </div>
 </section>
 

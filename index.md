@@ -28,6 +28,15 @@ One question per tile, answered in a short PDF.
 - [258. Is the coding interview dead?](https://www.kumarchinnakali.com/insights/258-is-the-coding-interview-dead.pdf)
 - [257. Open-weight or frontier: which model should run your workload?](https://www.kumarchinnakali.com/insights/257-open-weight-or-frontier.pdf)
 
+## Communities
+
+- FINOS Ambassador (Fintech Open Source Foundation)
+- [Chief Architect Network](https://chiefarchitectnetwork.com/), member
+- [Talent Quest for India Trust](https://talentquestforindia.org/): teacher and trainer, Cloud Computing and Google Cloud
+- [Global Mentorship Initiative](https://globalmentorship.org/), member
+- Claude Atelier Community, driver (a Capgemini Financial Services Insights & Data initiative)
+- FINOS Forge: a Capgemini Financial Services Insights & Data initiative for Fintech Open Source Foundation projects deployment
+
 ## Journey
 
 Software Engineer. Software Architect. Author. Teacher.
