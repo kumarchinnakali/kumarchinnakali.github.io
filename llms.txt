@@ -9,7 +9,7 @@ This site is a front door, not a sales page. Agents are welcome to read, summari
 ## Sections
 
 - [Failures](https://www.kumarchinnakali.com/#failures): Failure stories and lessons learned
-- [Books](https://www.kumarchinnakali.com/#books): The Little Book of Data Clarity (2026, new) and The Little Book of AI Clarity (2026)
+- [Books](https://www.kumarchinnakali.com/#books): The Little Book of AI Clarity (2026) and The Little Book of Data Clarity (2026, new)
 - [Conferences](https://www.kumarchinnakali.com/#conferences): Conference talks
 - [Teaching](https://www.kumarchinnakali.com/#teaching): One-to-one guidance for Claude and Google Cloud agentic architecture certifications
 - [Insights Nexus](https://www.kumarchinnakali.com/#insights): One question per tile, answered in a short PDF
