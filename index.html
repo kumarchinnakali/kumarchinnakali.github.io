@@ -99,12 +99,8 @@ nav .links a:hover{color:var(--ink)}
 @media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
 .books{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:28px;margin-top:20px}
 .book{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;align-items:start}
-.cover{aspect-ratio:2/3;border-radius:2px;background:var(--ink);color:var(--bg);padding:12px 8px;display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;font-family:Inter,sans-serif}
-.cover small{font-size:7px;letter-spacing:.18em;font-weight:600;margin-top:4px}
-.cover b{font-size:22px;font-weight:800;line-height:1}
-.cover b:first-of-type{margin-top:auto;font-size:26px}
-.cover em{font-style:normal;font-size:6.5px;letter-spacing:.1em;margin-top:8px}
-.cover i{font-style:normal;font-size:5.5px;letter-spacing:.08em;margin-top:auto;opacity:.85}
+.cover{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:3px;box-shadow:0 1px 2px rgb(0 0 0/.12),0 8px 20px -8px rgb(0 0 0/.25)}
+.new{display:inline-block;vertical-align:middle;font-size:12px;font-weight:600;color:var(--blue);border:1px solid var(--blue);border-radius:999px;padding:1px 8px;margin-left:6px}
 .book p{margin:0 0 6px;color:var(--soft);font-size:15px}
 .list{list-style:none;padding:0;margin:24px 0 0;border-top:1px solid var(--line)}
 .list li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:6px 24px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
@@ -198,7 +194,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   <div class="wrap">
     <h2 id="books-h">Books</h2>
     <p class="soft">Big ideas, made simple.</p>
-    <div class="books" id="booklist"><div class="book"><a class="cover" href="https://www.amazon.ca/dp/B0HG813MNC" rel="noopener" aria-label="The Little Book of AI Clarity cover"><small>The Little Book of</small><b>AI</b><b>Clarity.</b><em>108 simple sketches</em><i>Sharma · Chinnakali · Kumar</i></a><div><h3>The Little Book of AI Clarity</h3><p>108 simple sketches on agents, multi-agents and the future of intelligence. Written with my daughter Anuja Kumar and Ajay Sharma.</p><a class="read" href="https://www.amazon.ca/dp/B0HG813MNC" rel="noopener">2026 · Get the book</a></div></div></div>
+    <div class="books" id="booklist"><div class="book"><img class="cover" src="images/books/data-clarity.jpg" width="400" alt="The Little Book of Data Clarity cover" loading="lazy"><div><h3>The Little Book of Data Clarity <span class="new">New</span></h3><p>108 simple sketches to understand data, AI agents and the future of intelligence.</p><span class="read">2026 · Out now</span></div></div><div class="book"><a href="https://www.amazon.ca/dp/B0HG813MNC" rel="noopener"><img class="cover" src="images/books/ai-clarity.jpg" width="400" alt="The Little Book of AI Clarity cover" loading="lazy"></a><div><h3>The Little Book of AI Clarity</h3><p>108 simple sketches on agents, multi-agents and the future of intelligence. Written with my daughter Anuja Kumar and Ajay Sharma.</p><a class="read" href="https://www.amazon.ca/dp/B0HG813MNC" rel="noopener">2026 · Get the book</a></div></div></div>
     
   </div>
 </section>
