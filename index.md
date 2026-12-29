@@ -9,8 +9,8 @@ Welcome. Thank you for your precious time. Kumar Chinnakali Helping banks and in
 
 ## Books
 
-- [The Little Book of AI Clarity](https://www.amazon.ca/dp/B0HG813MNC) (2026): 108 simple sketches to understand agents, multi-agents and the future of intelligence. Written with my daughter Anuja Kumar and Ajay Sharma.
-- [The Little Book of Data Clarity](https://www.amazon.com/dp/B0HXZ21BSR) (2026, new): 108 simple sketches to understand data, AI agents and the future of intelligence. By Kumar Chinnakali.
+- [The Little Book of AI Clarity](https://www.amazon.ca/dp/B0HG813MNC) (published August 2026): 108 simple sketches to understand agents, multi-agents and the future of intelligence. Written with my daughter Anuja Kumar and Ajay Sharma.
+- [The Little Book of Data Clarity](https://www.amazon.com/dp/B0HXZ21BSR) (published December 2026, new): 108 simple sketches to understand data, AI agents and the future of intelligence. By Kumar Chinnakali.
 
 ## Conferences
 
