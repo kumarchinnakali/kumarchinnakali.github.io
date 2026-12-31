@@ -28,6 +28,7 @@ Why one-to-one? Now you get it. Nothing is more persuasive than what you experie
 
 One question per tile, answered in a short PDF.
 
+- [259. How do you pick the applied Data and AI books worth your time?](https://www.kumarchinnakali.com/insights/259-how-do-you-pick-data-and-ai-books.pdf)
 - [258. Is the coding interview dead?](https://www.kumarchinnakali.com/insights/258-is-the-coding-interview-dead.pdf)
 - [257. Open-weight or frontier: which model should run your workload?](https://www.kumarchinnakali.com/insights/257-open-weight-or-frontier.pdf)
 
