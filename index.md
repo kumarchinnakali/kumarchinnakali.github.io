@@ -22,6 +22,8 @@ Welcome. Thank you for your precious time. Kumar Chinnakali Helping banks and in
 
 One-to-one, premium guidance for Claude certifications (Kumar holds Claude Certified Architect – Professional and Foundations, Developer – Foundations, Associate – Foundations) and Google Cloud Professional Agentic Architect. Also holds AI Economics Fundamentals 2026 (The Linux Foundation, [badge](https://www.credly.com/badges/bd87ba92-52f4-427b-84f8-5ae5c1882098)). Contact: kumar.chinnakali@gmail.com
 
+Why one-to-one? Now you get it. Nothing is more persuasive than what you experience first-hand.
+
 ## Insights Nexus
 
 One question per tile, answered in a short PDF.
